@@ -1098,8 +1098,8 @@
 <span class="sblock-label">Valoración</span>
 <span class="status-pill good" id="val-pill">▼ Barata</span>
 </div>
-<div class="sblock-num"><b id="val-score" style="color:var(--good)">80</b><span>/ 100</span></div>
-<div class="sblock-bar"><i class="good" id="val-bar" style="width:79.5%"></i></div>
+<div class="sblock-num"><b id="val-score" style="color:var(--good)">79</b><span>/ 100</span></div>
+<div class="sblock-bar"><i class="good" id="val-bar" style="width:79.4%"></i></div>
 <div class="sblock-sub">6 métricas de fondo: dónde está el precio respecto a lo que pagaron los tenedores y a su propia tendencia.</div>
 </div>
 <div class="sblock">
@@ -1107,8 +1107,8 @@
 <span class="sblock-label">Momento</span>
 <span class="status-pill neutral" id="mom-pill">● Justa</span>
 </div>
-<div class="sblock-num"><b id="mom-score" style="color:var(--neutral)">51</b><span>/ 100</span></div>
-<div class="sblock-bar"><i class="neutral" id="mom-bar" style="width:51.2%"></i></div>
+<div class="sblock-num"><b id="mom-score" style="color:var(--neutral)">53</b><span>/ 100</span></div>
+<div class="sblock-bar"><i class="neutral" id="mom-bar" style="width:52.8%"></i></div>
 <div class="sblock-sub">2 métricas de corto plazo: si el precio viene de moverse rápido y cómo está de eufórico el mercado.</div>
 </div>
 </div>
@@ -1116,7 +1116,7 @@
 <b id="verdict-title">Las dos lecturas se contradicen</b>
 <span id="verdict-body">Barata por fundamentales, recalentada a corto plazo. Históricamente eso no ha sido una señal de venta, pero sí un mal momento para entrar de golpe.</span>
 </div>
-<div class="group-head"><span>Valoración</span><span class="group-meta">6 métricas · media <b id="val-avg">80</b></span></div>
+<div class="group-head"><span>Valoración</span><span class="group-meta">6 métricas · media <b id="val-avg">79</b></span></div>
 <div class="ind-list">
 <div class="ind-row" data-g="val" data-k="mvrv">
 <div class="ind-main">
@@ -1134,8 +1134,8 @@
 <div class="ind-desc">Emisión diaria de BTC valorada en dólares vs. su media de 365 días. Por debajo de 0.5 refleja capitulación de mineros.</div>
 </div>
 <div class="ind-val-wrap">
-<div class="ind-val-top"><span class="ind-val">0.69×</span><span class="ind-tag good">Muy barata</span></div>
-<div class="ind-bar"><i class="good" style="width:95%"></i></div>
+<div class="ind-val-top"><span class="ind-val">0.72×</span><span class="ind-tag good">Muy barata</span></div>
+<div class="ind-bar"><i class="good" style="width:94%"></i></div>
 </div>
 </div>
 <div class="ind-row" data-g="val" data-k="realized">
@@ -1161,7 +1161,7 @@
 <div class="ind-row" data-g="val" data-k="mayer">
 <div class="ind-main">
 <div class="ind-name">Mayer Multiple <span class="tag-live">en vivo</span></div>
-<div class="ind-desc">Precio actual vs. su media móvil de 200 días (<span data-anchor="sma200">$20,539</span>). Por debajo de 0.8× señala un descuento significativo.</div>
+<div class="ind-desc">Precio actual vs. su media móvil de 200 días (<span data-anchor="sma200">$20,498</span>). Por debajo de 0.8× señala un descuento significativo.</div>
 </div>
 <div class="ind-val-wrap">
 <div class="ind-val-top"><span class="ind-val">2.40×</span><span class="ind-tag critical">Muy cara</span></div>
@@ -1179,7 +1179,7 @@
 </div>
 </div>
 </div>
-<div class="group-head"><span>Momento</span><span class="group-meta">2 métricas · media <b id="mom-avg">51</b></span></div>
+<div class="group-head"><span>Momento</span><span class="group-meta">2 métricas · media <b id="mom-avg">53</b></span></div>
 <div class="ind-list">
 <div class="ind-row" data-g="mom" data-k="rsi">
 <div class="ind-main">
@@ -1197,8 +1197,8 @@
 <div class="ind-desc">Sentimiento de mercado a corto plazo. Miedo extremo (10–25) ha sido zona de acumulación para inversores de valor. El índice solo publica un valor al día.</div>
 </div>
 <div class="ind-val-wrap">
-<div class="ind-val-top"><span class="ind-val">16</span><span class="ind-tag good">Muy barata</span></div>
-<div class="ind-bar"><i class="good" style="width:84%"></i></div>
+<div class="ind-val-top"><span class="ind-val">13</span><span class="ind-tag good">Muy barata</span></div>
+<div class="ind-bar"><i class="good" style="width:87%"></i></div>
 </div>
 </div>
 </div>
@@ -1470,16 +1470,16 @@
 
   // Anclas refrescadas cada noche por la tarea programada.
   var ANCHOR = {
-    price:         49294.2,
-    sma200:        20539.3,
+    price:         49194.4,
+    sma200:        20497.7,
     realizedPrice: 49735.8,
-    puell:         0.69,
-    puellAtPrice:  49294.2,
+    puell:         0.72,
+    puellAtPrice:  49194.4,
     rsiFallback:   81.5
   };
 
   // Puntuaciones de las metricas que no tienen version intradia.
-  var DAILY = { mvrv: 100.0, rhodl: 82.5, fg: 84.0 };
+  var DAILY = { mvrv: 100.0, rhodl: 82.5, fg: 87.0 };
 
   // Umbrales del rainbow chart, de mas barata a mas cara.
   var BANDS = [
