@@ -982,5 +982,13 @@
   "min": null,
   "municipio": null,
   "provincia": null
+ },
+ "2027-01-02": {
+  "brent": null,
+  "crudo_l": null,
+  "fx": 0.94473,
+  "min": null,
+  "municipio": null,
+  "provincia": null
  }
 }
